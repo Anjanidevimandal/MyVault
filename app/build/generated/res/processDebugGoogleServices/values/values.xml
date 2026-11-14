@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">370672171681</string>
+    <string name="google_api_key" translatable="false">AIzaSyA3M2OCG9leKq7NVxm_I0wEuBgrt2sGNxw</string>
+    <string name="google_app_id" translatable="false">1:370672171681:android:9dc2b8ba385c3110234ee0</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyA3M2OCG9leKq7NVxm_I0wEuBgrt2sGNxw</string>
+    <string name="google_storage_bucket" translatable="false">myvault-26981.firebasestorage.app</string>
+    <string name="project_id" translatable="false">myvault-26981</string>
+</resources>
